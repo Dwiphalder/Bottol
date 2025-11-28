@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Math & Live Guide",
+  "description": "A next-generation calculator with AI math solving capabilities and a real-time multimodal AI assistant to guide you through problems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
